@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)", "Read(./secrets.json)",
+      "Read(~/.ssh/**)", "Read(~/.aws/**)",
+      "Edit(./.github/workflows/**)",
+      "Bash(git push --force*)", "Bash(git push -f*)", "Bash(curl * | *sh*)"
+    ],
+    "ask": ["Bash(git push*)", "Bash(npm publish*)", "Bash(terraform apply*)"]
+  },
+  "hooks": {
+    "Stop": [
+      { "hooks": [ { "type": "command",
+        "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/stop-gate.sh\" 'python3 -m pytest -q -x'" } ] }
+    ]
+  }
+}

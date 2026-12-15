@@ -14,6 +14,9 @@ rate, tokens, time and cost. 887 scored runs, December 2026.
 - **Avoid on large codebases:** a fixed code-driven workflow that pastes files into every prompt (81% of its calls went
   over 100K tokens), and a plan-then-execute step runner (11–20% pass; one wrong plan step blocks the rest).
 
+**Practical guide:** [BEST-PRACTICES.md](BEST-PRACTICES.md) (which setup for which task, context, effort, quality gates,
+safety, model pinning, running many sessions) and ready-to-copy files in [`templates/`](templates/).
+
 This is an incomplete study: the runs were stopped early (see [Limits](#limits)). Treat the numbers as evidence for
 these patterns on this model and these tasks, not as a general ranking.
 
@@ -160,6 +163,8 @@ Use the orchestrator instead when the parts depend on each other or must be done
 | `arms/` | Prompts and code of each setup. |
 | `harness/` | Run sandbox, recording proxy, scoring, result recording, concurrency gate. |
 | `analysis/` | Scripts that produced `summary.json` and `runs.csv`. |
+| `BEST-PRACTICES.md` | How to apply the results, with the numbers behind each rule. |
+| `templates/` | `.claude/settings.json` (deny rules + Stop hook), `hooks/stop-gate.sh`, `agents/worker.md`, both lead prompts, `run-headless.sh`. |
 
 ## License
 
