@@ -1,0 +1,379 @@
+[
+ {
+  "id": "D1",
+  "repo": "django",
+  "pr": 21982,
+  "title": "Fixed #35899 -- Allowed multiline template tags.",
+  "parent": "a6304ac10554b97ea2458d27144e02db6dd95230",
+  "oid": "e74c8a808ea232480674ec0ca73bac83ba8594aa",
+  "src": [
+   "django/template/base.py",
+   "django/template/defaulttags.py",
+   "django/template/engine.py",
+   "django/template/loader_tags.py",
+   "docs/internals/deprecation.txt",
+   "docs/ref/templates/language.txt",
+   "docs/releases/6.2.txt",
+   "docs/topics/templates.txt"
+  ],
+  "tests": [
+   "tests/template_tests/syntax_tests/test_basic.py",
+   "tests/template_tests/syntax_tests/test_comment.py",
+   "tests/template_tests/syntax_tests/test_named_endblock.py",
+   "tests/template_tests/syntax_tests/test_partials.py",
+   "tests/template_tests/syntax_tests/test_verbatim.py",
+   "tests/template_tests/test_base.py",
+   "tests/template_tests/test_engine.py"
+  ]
+ },
+ {
+  "id": "D2",
+  "repo": "django",
+  "pr": 21855,
+  "title": "Fixed #37232 -- Added support for the HTTP QUERY method.",
+  "parent": "45fe4636d8d147b87040170a6cee4ab036ed2324",
+  "oid": "5c13b5a19864807cae7266339554c14e151e5961",
+  "src": [
+   "django/contrib/admin/options.py",
+   "django/contrib/auth/admin.py",
+   "django/middleware/common.py",
+   "django/middleware/csrf.py",
+   "django/middleware/http.py",
+   "django/test/client.py",
+   "django/utils/cache.py",
+   "django/views/decorators/http.py",
+   "django/views/generic/base.py",
+   "docs/ref/class-based-views/base.txt",
+   "docs/ref/csrf.txt",
+   "docs/ref/middleware.txt",
+   "docs/ref/request-response.txt",
+   "docs/releases/6.2.txt",
+   "docs/topics/conditional-view-processing.txt",
+   "docs/topics/http/decorators.txt",
+   "docs/topics/testing/advanced.txt",
+   "docs/topics/testing/tools.txt"
+  ],
+  "tests": [
+   "tests/admin_views/tests.py",
+   "tests/conditional_processing/tests.py",
+   "tests/csrf_tests/tests.py",
+   "tests/decorators/test_http.py",
+   "tests/generic_views/test_base.py",
+   "tests/middleware/tests.py",
+   "tests/test_client/tests.py",
+   "tests/test_client/urls.py",
+   "tests/test_client/views.py"
+  ]
+ },
+ {
+  "id": "D3",
+  "repo": "django",
+  "pr": 22137,
+  "title": "Fixed #37419 -- Included CSP nonces in headers for streaming responses.",
+  "parent": "6de4b35a79b8131cffe433aab67c20cae7ad8e56",
+  "oid": "3d3d943b7442f1f5278ed876331a06047fa96ea8",
+  "src": [
+   "django/core/checks/security/base.py",
+   "django/middleware/csp.py",
+   "django/utils/csp.py",
+   "docs/ref/csp.txt",
+   "docs/releases/6.2.txt"
+  ],
+  "tests": [
+   "tests/middleware/test_csp.py"
+  ]
+ },
+ {
+  "id": "Y1",
+  "repo": "sympy",
+  "pr": 31626,
+  "title": "Use exact integer arithmetic for discrete bounds",
+  "parent": "6d2ab1118ed1a21da8221c2f491b885bb1b3ae10",
+  "oid": "65ee0389b4d208d6c7abd3545b982ae4ae9ee05f",
+  "src": [
+   "sympy/combinatorics/schur_number.py",
+   "sympy/core/intfunc.py",
+   "sympy/ntheory/ecm.py",
+   "sympy/polys/densetools.py",
+   "sympy/polys/domains/domain.py",
+   "sympy/polys/domains/integerring.py",
+   "sympy/polys/factortools.py",
+   "sympy/polys/polyroots.py",
+   "sympy/polys/rootisolation.py"
+  ],
+  "tests": [
+   "sympy/combinatorics/tests/test_schur_number.py",
+   "sympy/core/tests/test_numbers.py",
+   "sympy/polys/tests/test_polyroots.py",
+   "sympy/polys/tests/test_rootisolation.py"
+  ]
+ },
+ {
+  "id": "Y2",
+  "repo": "sympy",
+  "pr": 31617,
+  "title": "Avoid assumptions about expression type after evaluation",
+  "parent": "0c350c42ae68702e8d5476ab27f39efdc1cd6fbb",
+  "oid": "dd700980c8a49d1aee5cf4fe477951d978671b51",
+  "src": [
+   "sympy/physics/quantum/trace.py",
+   "sympy/simplify/cse_main.py",
+   "sympy/solvers/pde.py",
+   "sympy/stats/crv.py",
+   "sympy/stats/drv.py",
+   "sympy/stats/rv.py"
+  ],
+  "tests": [
+   "sympy/physics/quantum/tests/test_trace.py",
+   "sympy/simplify/tests/test_cse.py",
+   "sympy/solvers/tests/test_pde.py",
+   "sympy/stats/tests/test_continuous_rv.py",
+   "sympy/stats/tests/test_discrete_rv.py",
+   "sympy/stats/tests/test_mix.py"
+  ]
+ },
+ {
+  "id": "Y3",
+  "repo": "sympy",
+  "pr": 31614,
+  "title": "simplify: preserve binding scopes during CSE",
+  "parent": "a5d042884184bfd9a7da154a0c350974b2a5e583",
+  "oid": "1a7b9a2e8e5ae5322c6fd1ba94640ac66b91a3fe",
+  "src": [
+   "sympy/simplify/cse_main.py"
+  ],
+  "tests": [
+   "sympy/simplify/tests/test_cse.py",
+   "sympy/utilities/tests/test_lambdify.py"
+  ]
+ },
+ {
+  "id": "P1",
+  "repo": "mypy",
+  "pr": 22286,
+  "title": "Use both sides of type context for generic type inference (part 1)",
+  "parent": "49d0cfcdc24d19b83dc3b8ed7996a74f1a43df75",
+  "oid": "902ebb2a29df611e642e28b39bd8cbeb4eb1c876",
+  "src": [
+   "mypy/checkexpr.py",
+   "mypy/constraints.py",
+   "mypy/infer.py",
+   "mypy/join.py",
+   "mypy/messages.py",
+   "mypy/typeops.py"
+  ],
+  "tests": [
+   "test-data/unit/check-functions.test",
+   "test-data/unit/check-inference-context.test",
+   "test-data/unit/check-parameter-specification.test",
+   "test-data/unit/check-python313.test",
+   "test-data/unit/check-recursive-types.test",
+   "test-data/unit/check-typeguard.test",
+   "test-data/unit/check-typevar-tuple.test",
+   "test-data/unit/check-warnings.test"
+  ]
+ },
+ {
+  "id": "P2",
+  "repo": "mypy",
+  "pr": 22336,
+  "title": "Make joins with Any more precise",
+  "parent": "d027c7c8c7f90e4b64e252476aa24eb34fadae5e",
+  "oid": "879da562a4bba1ff8023799afad195bc364b730a",
+  "src": [
+   "mypy/argmap.py",
+   "mypy/checkexpr.py",
+   "mypy/join.py",
+   "mypy/meet.py",
+   "mypy/typestate.py"
+  ],
+  "tests": [
+   "mypy/test/testsolve.py",
+   "mypy/test/testtypes.py",
+   "mypyc/test-data/irbuild-lists.test",
+   "mypyc/test-data/irbuild-tuple.test",
+   "test-data/unit/check-classes.test",
+   "test-data/unit/check-functions.test",
+   "test-data/unit/check-generics.test",
+   "test-data/unit/check-inference.test",
+   "test-data/unit/check-native-int.test",
+   "test-data/unit/check-typeddict.test",
+   "test-data/unit/typexport-basic.test"
+  ]
+ },
+ {
+  "id": "L1",
+  "repo": "pylint",
+  "pr": 11722,
+  "title": "Require checker to handle the async nodes like non-async node unless they shouldn't",
+  "parent": "1f0766403204ab8daf6b878f61dbaea8c5cc1ec3",
+  "oid": "b58ab46b8d7758122b94d82b7ee012dc42c8e660",
+  "src": [
+   "custom_dict.txt",
+   "doc/user_guide/checkers/extensions.rst",
+   "doc/whatsnew/fragments/11722.false_negative",
+   "doc/whatsnew/fragments/11722.false_positive",
+   "pylint/checkers/design_analysis.py",
+   "pylint/checkers/looping_iterator_checker.py",
+   "pylint/checkers/refactoring/refactoring_checker.py",
+   "pylint/checkers/stdlib.py",
+   "pylint/extensions/dunder.py"
+  ],
+  "tests": [
+   "tests/checkers/unittest_async_visitors.py",
+   "tests/functional/c/consider/consider_using_with.py",
+   "tests/functional/c/consider/consider_using_with.txt",
+   "tests/functional/ext/bad_dunder/bad_dunder_name.py",
+   "tests/functional/ext/bad_dunder/bad_dunder_name.txt",
+   "tests/functional/i/inconsistent/inconsistent_returns.py",
+   "tests/functional/i/inconsistent/inconsistent_returns.txt",
+   "tests/functional/l/looping_iterator.py",
+   "tests/functional/l/looping_iterator.txt",
+   "tests/functional/m/method_cache_max_size_none.py",
+   "tests/functional/m/method_cache_max_size_none.txt",
+   "tests/functional/s/singledispatch/singledispatch_method.py",
+   "tests/functional/s/singledispatch/singledispatch_method.txt",
+   "tests/functional/s/singledispatch/singledispatchmethod_function.py",
+   "tests/functional/s/singledispatch/singledispatchmethod_function.txt",
+   "tests/functional/t/too/too_many_branches.py",
+   "tests/functional/t/too/too_many_branches.txt",
+   "tests/functional/t/too/too_many_nested_blocks.py",
+   "tests/functional/t/too/too_many_nested_blocks.txt",
+   "tests/functional/u/useless/useless_return.py",
+   "tests/functional/u/useless/useless_return.txt",
+   "tests/pyreverse/functional/class_diagrams/colorized_output/colorized.mmd",
+   "tests/pyreverse/functional/class_diagrams/colorized_output/colorized.puml",
+   "tests/pyreverse/functional/class_diagrams/colorized_output/custom_colors.dot",
+   "tests/pyreverse/functional/class_diagrams/colorized_output/custom_colors.puml"
+  ]
+ },
+ {
+  "id": "L2",
+  "repo": "pylint",
+  "pr": 11981,
+  "title": "Fix crashes when a metaclass attribute lookup cannot be inferred",
+  "parent": "fa9af54adb443248fef020494951a72405875545",
+  "oid": "b69dacef98edeeacb475e8721299aab48523a081",
+  "src": [
+   "doc/whatsnew/fragments/11981.bugfix",
+   "pylint/checkers/match_statements_checker.py",
+   "pylint/checkers/strings.py",
+   "pylint/checkers/typecheck.py",
+   "pylint/checkers/utils.py"
+  ],
+  "tests": [
+   "tests/functional/r/regression_04/metaclass_uninferable_attribute.py"
+  ]
+ },
+ {
+  "id": "T1",
+  "repo": "pytest",
+  "pr": 15298,
+  "title": "Store a timing.Duration in CallInfo",
+  "parent": "4b3bb3cca4bb53ffe38473b7f29d832d42a4177b",
+  "oid": "0212785e34eb635b3359e4eccc757de95bf39036",
+  "src": [
+   "changelog/15201.bugfix.rst",
+   "src/_pytest/runner.py",
+   "src/_pytest/subtests.py",
+   "src/_pytest/timing.py",
+   "src/_pytest/unittest.py"
+  ],
+  "tests": [
+   "testing/test_runner.py",
+   "testing/test_subtests.py"
+  ]
+ },
+ {
+  "id": "T2",
+  "repo": "pytest",
+  "pr": 15458,
+  "title": "Fix two races between cleanups of the same temporary root",
+  "parent": "72c941a553140a946a4fe08cf49b3372a30cea86",
+  "oid": "92a58b069eba8268cf08d546cd1b6a79ff781943",
+  "src": [
+   "AUTHORS",
+   "changelog/15435.bugfix.rst",
+   "src/_pytest/pathlib.py"
+  ],
+  "tests": [
+   "testing/test_pathlib.py",
+   "testing/test_tmpdir.py"
+  ]
+ },
+ {
+  "id": "W1",
+  "repo": "werkzeug",
+  "pr": 3335,
+  "title": "modify headers and body in place",
+  "parent": "665e760ca6325a348ce03e5cf780b17e4be01848",
+  "oid": "ef9c58f4ec28d43505da989fb6867af675930b41",
+  "src": [
+   "CHANGES.rst",
+   "docs/wrappers.rst",
+   "src/werkzeug/wrappers/response.py",
+   "src/werkzeug/wsgi.py"
+  ],
+  "tests": [
+   "tests/test_internal.py",
+   "tests/test_wrappers.py"
+  ]
+ },
+ {
+  "id": "D4",
+  "repo": "django",
+  "pr": 16681,
+  "title": "Fixed #37373 -- Deprecated QuerySet.extra(select, where, order_by).",
+  "parent": "772fe0ac781c31cba6827337dcaeb7f08b7473b2",
+  "oid": "0d27781fae8fc6b2c2abdd859191559b184f6e68",
+  "src": [
+   "django/db/models/fields/related_descriptors.py",
+   "django/db/models/query.py",
+   "django/db/models/sql/compiler.py",
+   "django/db/models/sql/query.py",
+   "django/db/models/sql/where.py",
+   "docs/internals/deprecation.txt",
+   "docs/ref/models/querysets.txt",
+   "docs/releases/6.2.txt"
+  ],
+  "tests": [
+   "tests/aggregation/tests.py",
+   "tests/aggregation_regress/tests.py",
+   "tests/annotations/tests.py",
+   "tests/backends/tests.py",
+   "tests/basic/tests.py",
+   "tests/defer/tests.py",
+   "tests/delete_regress/tests.py",
+   "tests/extra_regress/__init__.py",
+   "tests/extra_regress/tests.py",
+   "tests/filtered_relation/tests.py",
+   "tests/lookup/tests.py",
+   "tests/many_to_one/tests.py",
+   "tests/ordering/tests.py",
+   "tests/queries/test_qs_combinators.py",
+   "tests/queries/tests.py",
+   "tests/schema/tests.py",
+   "tests/select_related/tests.py"
+  ]
+ },
+ {
+  "id": "T3",
+  "repo": "pytest",
+  "pr": 15296,
+  "title": "Accept numeric strings for verbosity options in TOML again, with a deprecation",
+  "parent": "8b005ed7f972987033ec34dc1e68b0635fb8142b",
+  "oid": "08017d9ada4c72a7b6a78f7873c238070e24c982",
+  "src": [
+   "changelog/15290.bugfix.rst",
+   "changelog/15290.deprecation.rst",
+   "doc/en/deprecations.rst",
+   "src/_pytest/config/__init__.py",
+   "src/_pytest/deprecated.py",
+   "src/_pytest/tmpdir.py"
+  ],
+  "tests": [
+   "testing/test_config.py",
+   "testing/test_tmpdir.py"
+  ]
+ }
+]
