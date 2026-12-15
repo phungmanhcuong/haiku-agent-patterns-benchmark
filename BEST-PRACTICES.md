@@ -2,7 +2,7 @@
 
 What held up in this benchmark (Claude Haiku 5.5, Claude Code CLI, 887 scored runs; see [README](README.md) for the
 data) plus 30 small live tests of hooks and permission rules. Every rule below cites the number behind it. Ready-to-copy
-files are in [`templates/`](templates/).
+files are in [`templates/`](templates/). Terms are defined in [GLOSSARY.md](GLOSSARY.md).
 
 ## 1. Pick the setup by task shape
 
