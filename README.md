@@ -168,6 +168,10 @@ Use the orchestrator instead when the parts depend on each other or must be done
 | `BEST-PRACTICES.md` | How to apply the results, with the numbers behind each rule. |
 | `templates/` | `.claude/settings.json` (deny rules + Stop hook), `hooks/stop-gate.sh`, `agents/worker.md`, both lead prompts, `run-headless.sh`. |
 
+## Contributing
+
+[CONTRIBUTING.md](CONTRIBUTING.md) has the setup and the checks. Security: [SECURITY.md](SECURITY.md).
+
 ## License
 
 Code and prompts: MIT (see `LICENSE`). Task metadata refers to public upstream pull requests of the projects named
